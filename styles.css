@@ -8,3 +8,15 @@
 @media print{.header,.button,.finance-toolbar,.segmented,.read-progress,.simulator{display:none!important}.hero{min-height:400px}.hero-photo,.hero-shade{print-color-adjust:exact}.section{padding:35px 0}.chart-card,article,.org,.capital-grid{break-inside:avoid}.tablewrap{overflow:visible}body{font-size:12px}.container{padding:0 12px}}
 .finance-milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:10px}.finance-milestones article{padding:20px;background:#f3f8f8;border-left:4px solid var(--teal);border-radius:0 8px 8px 0}.finance-milestones article:nth-child(2){border-left-color:var(--blue)}.finance-milestones article:nth-child(3){border-left-color:#d8a23c}.finance-milestones b{color:var(--teal);font-size:.78rem;letter-spacing:.05em}.finance-milestones h3{font-size:1.12rem;margin-top:8px}.finance-milestones strong{font-size:1.8rem;letter-spacing:-.04em;color:var(--navy);display:block;margin-top:8px}.finance-milestones p{font-size:.85rem;margin-top:8px;color:var(--muted)}.finance-milestones+.note{margin-bottom:24px}.join .sheet{min-height:0;aspect-ratio:1.77;flex:none}.join figure{justify-content:center}.sim-inputs input[type=number]{min-width:0}
 @media(max-width:550px){.finance-milestones{grid-template-columns:1fr}.finance-milestones article{padding:16px}}
+
+.rn-edu{margin-top:24px;padding:22px;background:var(--pale);border-radius:18px}
+.rn-edu h3,.rn-talento h3{margin:0;color:var(--navy);font-size:clamp(20px,1.6vw,25px);line-height:1.24;letter-spacing:-.025em}
+.rn-marcas{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;gap:5%;background:white;padding:12px 5%;border-radius:12px;margin-top:18px}
+.rn-marcas>*{width:100%;height:82px;object-fit:contain;min-width:0}
+.rn-talento{margin-top:42px;display:grid;grid-template-columns:42% 1fr;background:var(--navy);border-radius:22px;overflow:hidden}
+.rn-talento img{width:100%;height:100%;min-height:0;object-fit:cover}
+.rn-talento div{padding:clamp(25px,3vw,48px)}
+.rn-talento h3{color:white;font-size:clamp(26px,2.5vw,38px)}
+.rn-talento p{color:#e3eff2;line-height:1.65;margin:16px 0 0}
+.rn-talento strong{color:var(--gold)}
+@media(max-width:760px){.rn-talento{grid-template-columns:1fr}.rn-talento img{height:auto}.rn-marcas{grid-template-columns:repeat(2,1fr);gap:8px}}
