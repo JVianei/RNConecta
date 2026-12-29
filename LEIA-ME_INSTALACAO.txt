@@ -1,0 +1,69 @@
+RN CONECTA PÚBLICA
+Pacote de instalação para servidor de hospedagem — 29/12/2026
+Projeto Estratégico 2027–2036 | Base conceitual: João Vianei Tenório
+
+1. REQUISITOS
+Site estático (HTML5, CSS, JavaScript). Não precisa de PHP, banco de dados,
+Node.js, npm, compilação nem configuração de API. O servidor deve servir
+arquivos estáticos por HTTP/HTTPS com os tipos MIME apropriados.
+Recomendado: domínio/subdomínio com certificado HTTPS ativo.
+
+2. INSTALAÇÃO EM HOSTGATOR / CPANEL OU HOSPEDAGEM CONVENCIONAL
+a) Faça backup dos arquivos existentes no diretório raiz do domínio.
+b) Abra o Gerenciador de Arquivos no cPanel e localize a raiz do domínio
+   (normalmente public_html, ou a pasta configurada para o domínio/subdomínio).
+c) Envie o ZIP e extraia seu conteúdo nesse diretório.
+d) Verifique se index.html, styles.css, app.js e a pasta assets/ estão
+   diretamente na raiz do site. Não altere seus nomes nem reorganize pastas.
+e) Acesse https://SEU-DOMINIO/ e confira o site.
+f) Remova o arquivo ZIP do diretório público após a extração, para evitar
+   que terceiros baixem o pacote de instalação. Guarde uma cópia privada.
+g) Se o acesso continuar exibindo página anterior, confira o diretório
+   correto, a precedência de arquivos index e o cache do navegador/CDN.
+
+3. TESTE EM COMPUTADOR ANTES DE PUBLICAR
+Extraia o ZIP. No terminal, entre na pasta que contém index.html.
+Se tiver Python 3 instalado, execute:
+    python -m http.server 8000
+Acesse http://localhost:8000 no navegador e encerre com Ctrl+C.
+Use HTTP ou HTTPS: abrir o HTML diretamente como arquivo local (file://)
+pode bloquear o carregamento do JSON financeiro por segurança do navegador.
+
+4. ARQUIVOS
+  index.html                      Página única, conteúdo institucional.
+  styles.css                      Identidade visual e layout responsivo.
+  app.js                          Navegação, gráficos, simuladores e exportação.
+  assets/model.json               Projeções dos três cenários, 2027–2036.
+  assets/territorio.png            Imagem conceitual de abertura.
+  assets/operacao.png              Imagens conceituais da operação.
+  assets/inter-regular.ttf         Fonte Inter Regular.
+  assets/inter-bold.ttf            Fonte Inter Bold.
+  assets/OFL.txt                  Licença das fontes Inter.
+  assets/projeto-estrategico.pdf   Relatório técnico de 32 páginas.
+  assets/apresentacao.pdf          Apresentação executiva de 26 slides.
+  assets/modelo-financeiro.xlsx    Planilha econômico-financeira.
+
+5. CHECKLIST DE HOMOLOGAÇÃO
+- Página aparece com identidade visual, fontes e imagens.
+- Menu navega entre as seções; leia também em smartphone.
+- Painel financeiro carrega e troca entre Conservador, Base e Expansão.
+- Seletor de exercício altera a DRE, o fluxo de caixa e o balanço.
+- Tabela financeira alterna horizontes e permite baixar CSV.
+- Simulador de economia reage às mudanças de valores.
+- PDFs, XLSX e roteiro de adesão podem ser baixados.
+- Verificar a existência de certificado HTTPS, ausência de conteúdo misto
+  e tipos MIME corretos para .js, .css, .json, .ttf, .pdf e .xlsx.
+
+6. PRIVACIDADE E MANUTENÇÃO
+A versão anterior foi publicada com acesso privado. Instalar este pacote
+em hospedagem pública convencional torna acessíveis a página, o JSON com
+projeções e os documentos nela disponibilizados. Se o estudo ainda for
+reservado, configure restrição de acesso no servidor antes de publicar.
+O site não exige cadastro, não envia formulários e executa a simulação no
+navegador; os links de referências abrem sites externos quando acionados.
+Os dados financeiros são projeções preliminares, não compromissos públicos.
+Se for necessário atualizar projeções, mantenha coerência entre model.json,
+planilha, relatório, slides e indicadores fixos do HTML.
+Não foram incluídas credenciais nem a configuração específica da hospedagem
+original do ChatGPT Sites, pois não são necessárias à instalação convencional.
+
